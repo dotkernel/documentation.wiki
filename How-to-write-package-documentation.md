@@ -1,6 +1,4 @@
-# How to write package documentation
-
-Each DotKernel project/package must have the following:
+# Each DotKernel project/package must have the following:
 * directory `docs/book`, with the following structure:
   * one file - `index.md` - that should be a short introduction or include the package's readme file (using `../../README.md`)
   * one directory for each supported version (`v1`, `v2`, `v3`, `v4`, `v5` etc). On each branch, `docs/book` should contain diretories up to the branch's own version - example, package where version `4.0` and `5.0` are supported:
